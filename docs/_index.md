@@ -76,7 +76,7 @@ const myRandomPod = new runpod.Pod("myRandomPod", {
   minVcpuCount: 2,
   minMemoryInGb: 15,
   gpuTypeId: "NVIDIA GeForce RTX 4090",
-  name: "RunPod Pytorch",
+  name: "Runpod Pytorch",
   imageName: "runpod/pytorch:2.8.0-py3.11-cuda12.8.1-cudnn-devel-ubuntu22.04",
   dockerArgs: "",
   ports: "8888/http",
@@ -155,7 +155,7 @@ func main() {
 			MinVcpuCount:      pulumi.Int(2),
 			MinMemoryInGb:     pulumi.Int(15),
 			GpuTypeId:         pulumi.String("NVIDIA GeForce RTX 4090"),
-			Name:              pulumi.String("RunPod Pytorch"),
+			Name:              pulumi.String("Runpod Pytorch"),
 			ImageName:         pulumi.String("runpod/pytorch"),
 			DockerArgs:        pulumi.String(""),
 			Ports:             pulumi.String("8888/http"),
@@ -257,7 +257,7 @@ try:
         min_vcpu_count=2,
         min_memory_in_gb=15,
         gpu_type_id="NVIDIA GeForce RTX 4090",
-        name="RunPod Pytorch",
+        name="Runpod Pytorch",
         image_name="runpod/pytorch",
         docker_args="",
         ports="8888/http",
@@ -344,7 +344,7 @@ resources:
       minVcpuCount: 2
       minMemoryInGb: 15
       gpuTypeId: "NVIDIA GeForce RTX 4090"
-      name: "RunPod Pytorch"
+      name: "Runpod Pytorch"
       imageName: "runpod/pytorch"
       dockerArgs: ""
       ports: "8888/http"
@@ -363,7 +363,7 @@ resources:
       imageName: "nginx:latest"
       isPublic: false
       isServerless: true
-      name: "RunPod Nginx"
+      name: "Runpod Nginx"
       ports: "8080/http"
       readme: "Test template"
       startJupyter: false
